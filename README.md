@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/hasinisriramoju/Leetcode/tree/master/0283-move-zeroes) |
 | [0435-non-overlapping-intervals](https://github.com/hasinisriramoju/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/hasinisriramoju/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/hasinisriramoju/Leetcode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/hasinisriramoju/Leetcode/tree/master/0739-daily-temperatures) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/hasinisriramoju/Leetcode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hasinisriramoju/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0435-non-overlapping-intervals](https://github.com/hasinisriramoju/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/hasinisriramoju/Leetcode/tree/master/0647-palindromic-substrings) |
 ## Hash Table
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/hasinisriramoju/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hasinisriramoju/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/hasinisriramoju/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/hasinisriramoju/Leetcode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/hasinisriramoju/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/hasinisriramoju/Leetcode/tree/master/0994-rotting-oranges) |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/hasinisriramoju/Leetcode/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
