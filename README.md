@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/hasinisriramoju/Leetcode/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/hasinisriramoju/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hasinisriramoju/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/hasinisriramoju/Leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/hasinisriramoju/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/hasinisriramoju/Leetcode/tree/master/0283-move-zeroes) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/hasinisriramoju/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hasinisriramoju/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/hasinisriramoju/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/hasinisriramoju/Leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/hasinisriramoju/Leetcode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/hasinisriramoju/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -184,18 +186,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/hasinisriramoju/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/hasinisriramoju/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/hasinisriramoju/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/hasinisriramoju/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/hasinisriramoju/Leetcode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/hasinisriramoju/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/hasinisriramoju/Leetcode/tree/master/0733-flood-fill) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/hasinisriramoju/Leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/hasinisriramoju/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/hasinisriramoju/Leetcode/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/hasinisriramoju/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/hasinisriramoju/Leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
