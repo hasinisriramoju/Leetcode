@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/hasinisriramoju/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hasinisriramoju/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/hasinisriramoju/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/hasinisriramoju/Leetcode/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/hasinisriramoju/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/hasinisriramoju/Leetcode/tree/master/0242-valid-anagram) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/hasinisriramoju/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/hasinisriramoju/Leetcode/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/hasinisriramoju/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/hasinisriramoju/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/hasinisriramoju/Leetcode/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/hasinisriramoju/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/hasinisriramoju/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
@@ -243,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/hasinisriramoju/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/hasinisriramoju/Leetcode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
