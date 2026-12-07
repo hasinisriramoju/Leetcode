@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/hasinisriramoju/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/hasinisriramoju/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/hasinisriramoju/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hasinisriramoju/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0435-non-overlapping-intervals](https://github.com/hasinisriramoju/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
@@ -258,4 +259,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/hasinisriramoju/Leetcode/tree/master/0596-classes-with-at-least-5-students) |
 | [1148-article-views-i](https://github.com/hasinisriramoju/Leetcode/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/hasinisriramoju/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/hasinisriramoju/Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/hasinisriramoju/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
