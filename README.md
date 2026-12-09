@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/hasinisriramoju/Leetcode/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/hasinisriramoju/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/hasinisriramoju/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [1143-longest-common-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/hasinisriramoju/Leetcode/tree/master/0383-ransom-note) |
 | [0647-palindromic-substrings](https://github.com/hasinisriramoju/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1143-longest-common-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Counting
 |  |
 | ------- |
@@ -317,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
