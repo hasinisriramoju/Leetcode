@@ -13,7 +13,7 @@ class Solution:
                     q.append((i,j))
                 if grid[i][j]==1:
                     pending+=1
-
+                    
         while q and pending>0:
             for i in range(len(q)):
 
