@@ -1,10 +1,21 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
-        dp=[0]*(n+1)
-        dp[0]=1
-        dp[1]=1
+        memo={}
+        def solve(n):
 
-        for i in range(2,n+1):
-            dp[i]=dp[i-1]+dp[i-2]
 
-        return dp[n]
+            if n==0:
+                return 1
+            if n<0:
+                return 0
+
+            if n in memo:
+                return memo[n]
+
+            a=solve(n-1)
+            b=solve(n-2)
+            ans=a+b
+            memo[n]=ans
+            return ans
+        return solve(n)
+        
