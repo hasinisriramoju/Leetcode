@@ -17,7 +17,9 @@ class Solution:
                 memo[i]=ans
                 return ans
             return solve(0)
+            #removing the last number 
         a=helper(nums[:-1])
+        #removing the fist oner and we are seeing whih one will give the max one
         b=helper(nums[1:])
 
         return max(a,b)
