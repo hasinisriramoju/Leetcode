@@ -1,13 +1,17 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        #seen=set()
-        #for i in range(len(nums)):
-           # if nums[i] in seen:
-               # return True
-        #    seen.add(nums[i])
-        #return False
-        return  len(nums)>len(set(nums))
-            
+
+        ## set() whenever u see duplicate think of 2 pointer or set 
+
+        if len(nums)==len(set(nums)):
+            return False
+        else:
+            return True
+ 
+
+
+
+        
 
      
 
