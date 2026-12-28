@@ -1,16 +1,22 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        maxprofit=0
-        leastprice=prices[0]
-        for i in range(1,len(prices)):
-            leastprice=min(leastprice,prices[i])
-        
-         
-            dayprofit=prices[i]-leastprice
-            
-            maxprofit=max(maxprofit,dayprofit)
+        left=0
+        right =0
+        maxpro=0
 
-        return maxprofit
+        while right<len(prices):
+            if prices[left]>prices[right]:
+                left=right
+            else:
+                profit=prices[right]-prices[left]
+                maxpro=max(maxpro,profit)
+            right+=1
+        return maxpro
+
+
+
+
+         
 
 
 
