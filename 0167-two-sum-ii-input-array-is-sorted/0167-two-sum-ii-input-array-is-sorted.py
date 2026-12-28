@@ -4,14 +4,17 @@ class Solution:
         right=len(s)-1
 
         while left<right:
-            total=s[left]+s[right]
 
-            if total ==target:
+            ans=s[left]+s[right]
+             
+
+
+            if ans==target:
                 return [left+1,right+1]
-            elif total<target:
-                left+=1
-            else:
+            elif ans>target:
                 right-=1
 
-        
-        
+            else:
+                left+=1
+
+ 
