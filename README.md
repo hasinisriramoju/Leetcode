@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/hasinisriramoju/Leetcode/tree/master/0322-coin-change) |
+| [0392-is-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/hasinisriramoju/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/hasinisriramoju/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/hasinisriramoju/Leetcode/tree/master/0494-target-sum) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/hasinisriramoju/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/hasinisriramoju/Leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/hasinisriramoju/Leetcode/tree/master/0383-ransom-note) |
+| [0392-is-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/hasinisriramoju/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1143-longest-common-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/1143-longest-common-subsequence) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/hasinisriramoju/Leetcode/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/hasinisriramoju/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/hasinisriramoju/Leetcode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/hasinisriramoju/Leetcode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/hasinisriramoju/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/hasinisriramoju/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/hasinisriramoju/Leetcode/tree/master/0876-middle-of-the-linked-list) |
