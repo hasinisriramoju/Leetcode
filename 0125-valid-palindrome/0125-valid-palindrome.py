@@ -1,11 +1,28 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        cleaned=""
-        for i in s:
-            if i.isalnum():
-                cleaned+=i.lower()
-        return cleaned==cleaned[::-1]
+        clean=""
 
+        for ch in s:
+            if ch.isalnum():
+                clean+=ch.lower()
+
+        if clean[::-1]==clean:
+            return True
+        else:
+            return False
+
+
+
+        
+
+        
+
+         
+         
+        
+
+         
+        
          
 
 
