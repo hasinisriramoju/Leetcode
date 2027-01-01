@@ -1,6 +1,7 @@
 class Solution:
     def findMaxAverage(self, nums: list[int], k: int) -> float:
         ans=0
+        total=0
         for i in range(k):
             ans+=nums[i]
             total=ans/k
@@ -12,9 +13,10 @@ class Solution:
             ans+=nums[right]
             ans-=nums[left]
             left+=1
-
             total=ans/k
 
             maxpar=max(maxpar,total)
+
         return maxpar
-         
+
+       
